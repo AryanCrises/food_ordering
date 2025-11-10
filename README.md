@@ -163,7 +163,7 @@ The app leverages **Firebase Realtime Database** and **Firebase Cloud Messaging 
 
 ## 👨‍💻 Contributor
 
-* **Anshul Agarwal** – \[Developer]
+* **Aryan Srivastava** – \[Developer]
 
 ---
 
